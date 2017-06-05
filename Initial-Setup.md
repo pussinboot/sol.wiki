@@ -1,0 +1,23 @@
+sol was built to be used with Resolume, but it includes models in order to use it with other video players (you can even write your own!)
+
+## installation
+
+you will need to have `ffmpeg` and `ffprobe` installed
+
+you can find binaries for Windows [here](http://ffmpeg.zeranoe.com/builds/)
+
+on OSX, assuming you have homebrew installed just type `brew install ffmpeg` or you can find binaries [here](https://evermeet.cx/ffmpeg/)
+
+sol was written for python 3, so make sure you have that installed, then either clone this repository (recommended if you want to use the templates included) and run `python setup.py install` or install from pypi with `pip install sol_vj`
+
+## running sol for the first time
+
+sol has several entry points.
+
+- `sol` : the primary gui client for sol
+- `sol_cl` : command line interface
+- `sol_mt` : command line interface running the multitouch server, use this if you want to control sol exclusively from a separate device or with the `-g` flag to generate thumbnails for said separate device
+
+type `sol` into your preferred cli and you will be greeted with the initial setup screen.
+
+
