@@ -1,3 +1,7 @@
-- Resolume
-- memepv
-- Isadora
+- [wiki home](https://github.com/pussinboot/sol/wiki)
+- [initial setup](https://github.com/pussinboot/sol/wiki/Initial-Setup)
+- [options overview](https://github.com/pussinboot/sol/wiki/Setup-Options)
+- [supported external software](https://github.com/pussinboot/sol/wiki/VJ-Software)
+  - [resolume](https://github.com/pussinboot/sol/wiki/VJ-Software#resolume)
+  - [memepv](https://github.com/pussinboot/sol/wiki/VJ-Software#memepv)
+  - [isadora](https://github.com/pussinboot/sol/wiki/VJ-Software#isadora)
