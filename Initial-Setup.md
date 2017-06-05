@@ -19,3 +19,5 @@ sol has several entry points.
 - `sol_mt` : command line interface running the multitouch server, use this if you want to control sol exclusively from a separate device or with the `-g` flag to generate thumbnails for said separate device
 
 type `sol` into your preferred cli and you will be greeted with the initial setup screen. you can get to this screen any time by selecting file - edit options.
+
+see [Setup Options](https://github.com/pussinboot/sol/wiki/Setup-Options) for a detailed explanation of all options
