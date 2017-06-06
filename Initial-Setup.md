@@ -18,6 +18,20 @@ sol has several entry points.
 - `sol_cl` : command line interface
 - `sol_mt` : command line interface running the multitouch server, use this if you want to control sol exclusively from a separate device or with the `-g` flag to generate thumbnails for said separate device
 
-type `sol` into your preferred cli and you will be greeted with the initial setup screen. you can get to this screen any time by selecting file - edit options.
+type `sol` into your preferred cli and you will be greeted with the initial setup screen.
 
-see [Setup Options](https://github.com/pussinboot/sol/wiki/Setup-Options) for a detailed explanation of all options
+see the [options overview](https://github.com/pussinboot/sol/wiki/Setup-Options) for a detailed explanation of all options
+
+once that's done see [supported external software](https://github.com/pussinboot/sol/wiki/VJ-Software) to get started with your VJ software of choice
+
+## using sol
+
+views
+
+midi
+
+mt gui
+
+## developing with sol
+
+osc maps
