@@ -35,7 +35,7 @@ if you want a light-weight composition using only the clips you have organized i
 
 # Memepv
 
-`memepv` is unreleased, it is a light weight vj player using mpv. if you'd like to help out get in touch.
+`memepv` is unreleased, it uses mpv to play videos and integrates with sol. if you'd like to help out get in touch.
 
 # Isadora
 
