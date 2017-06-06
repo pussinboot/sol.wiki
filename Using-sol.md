@@ -81,3 +81,28 @@ you can use the arrow keys to move around, pressing enter or double-clicking wil
 - **R**ename : opens up a dialog to rename the file
 - **T**ag : opens a dialog that lets you quickly tag clips with any of the tags already in your library or create new ones
 - **M**ove : opens a dialog that lets you move a clip to any other folder where you already have clips or a new one.
+
+# midi
+
+in order to use a midi controller with sol you need a way to translate midi messages to osc. see [midi2osc.v4p](https://github.com/pussinboot/sol/raw/master/docs/templates/midi2osc.v4p) for an example implementation in vvvv
+
+sol expects midi messages at osc address `/midi` and for them to be formatted as `[channel,key,n]`
+
+## configuration
+
+once you have midi input working, hit `file - config midi` to open the midi configuration window.
+
+play the note (whether that means wiggling a knob or hitting a button, etc.) you want to set to a certain action and then click on the action you want to bind it to. right click to clear, middle click to copy the note from the `test input` field. sol will try to identify the type of control itself, the types are as follows:
+
+- `togl` : for piano keys activate on hit down
+- `knob` : for relative controls `+/- n`
+- `sldr` : for absolute controls set to `n/127` (maps to float)
+
+alternatively edit the `midi.xml` file found in your sol savedata folder (you need to run the midi config at least once for it to appear)
+
+each line within the outermost `<midi>` tags should look like the following
+
+`<midi_key key="[channel, key]" osc_msg="/magi/layer0/cue 0" type="togl"/>`
+
+where `channel, key` come from your midi control, the `osc_msg` is replaced with the desired osc address and message, and `type` is one of the aforementioned midi control types.
+
