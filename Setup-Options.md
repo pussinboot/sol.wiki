@@ -20,4 +20,4 @@ on the *video player* page, you can choose your video players. if your vj softwa
 
 ![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/setup/4.PNG)
 
-on the *gui config* page, you can set sol to always be on top (in performance mode only). the *thumbnail options* affect how the thumbnails are displayed, the *hover refresh interval* determines the time between frames when hovering over a clip in milliseconds.
+on the *gui config* page, you can set sol to always be on top (in full view only). the *thumbnail options* affect how the thumbnails are displayed, the *hover refresh interval* determines the time between frames when hovering over a clip in milliseconds.
