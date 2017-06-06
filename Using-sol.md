@@ -114,4 +114,4 @@ to use `sol_mt`, enable it in the options and set the correct ip address for the
 
 a sample multitouch client implemented in vvvv can be found in my [modjlrr](https://github.com/pussinboot/modjlrr/tree/master/vvvv) repo under `sol_mt.v4p`
 
-if you wish to make your own, see [extending sol / building gui / sol_mt-like]
+if you wish to make your own, see [extending sol / gui / sol_mt](https://github.com/pussinboot/sol/wiki/Extending-sol#sol_mt)
