@@ -26,12 +26,10 @@ once that's done see [supported external software](https://github.com/pussinboot
 
 ## using sol
 
-views
+for an overview of the different views see [here](https://github.com/pussinboot/sol/wiki/Using-sol#views)
 
-midi
-
-mt gui
+to configure midi see [here](https://github.com/pussinboot/sol/wiki/Using-sol#midi)
 
 ## developing with sol
 
-osc maps
+[osc maps](https://github.com/pussinboot/sol/wiki/Extending-sol#magi)
