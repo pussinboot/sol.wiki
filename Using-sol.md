@@ -107,3 +107,9 @@ each line within the outermost `<midi>` tags should look like the following
 where `channel, key` come from your midi control, the `osc_msg` is replaced with the desired osc address and message, and `type` is one of the aforementioned midi control types.
 
 # sol_mt
+
+to use `sol_mt`, enable it in the options and set the correct ip address for the client. make sure port `6666` isn't blocked by your firewall.
+
+a sample multitouch client implemented in vvvv can be found in my [modjlrr](https://github.com/pussinboot/modjlrr/tree/master/vvvv) repo under `sol_mt.v4p`
+
+if you wish to make your own, see [extending sol / building gui / sol_mt-like]
