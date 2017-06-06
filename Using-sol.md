@@ -108,6 +108,8 @@ where `channel, key` come from your midi control, the `osc_msg` is replaced with
 
 # sol_mt
 
+`sol_mt` is a secondary gui that can run on the same device as sol or on another device on the same network.
+
 to use `sol_mt`, enable it in the options and set the correct ip address for the client. make sure port `6666` isn't blocked by your firewall.
 
 a sample multitouch client implemented in vvvv can be found in my [modjlrr](https://github.com/pussinboot/modjlrr/tree/master/vvvv) repo under `sol_mt.v4p`
