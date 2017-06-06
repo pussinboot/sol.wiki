@@ -8,9 +8,13 @@ this page describes the different views available in the main sol gui
 
 here is what the main view in sol looks like.
 
+at the very top is the menu bar, from which you can edit settings, save/load your library, import clips, change views, etc.
+
 ### clip controls
 
 at the top you have 2 (however many layers you want) clip controls. 
+
+![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/views/full_clip_control.png)
 
 at the top of each clip control is the clip name, double click to rename. 
 
@@ -28,13 +32,21 @@ on the bottom right are the three browsers: **search**, **tags**, and **browse**
 
 **search** lists all clips or lets you search for any clip by name
 
+![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/views/full_2.PNG)
+
 **tags** lets you search or browse through clips by tag
 
+![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/views/full_3.PNG)
+
 **browse** lets you browse through clips based off of their file location
+
+![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/views/full_4.PNG)
 
 drag a clip from any of these views onto the clip collection area to add it to the collection, double left- or right-click to activate from within the clip browser
 
 ### clip collections
+
+![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/views/full_clip_collection.png)
 
 on the left, underneath the clip controls are your clip collections. each clip collection stores 8 clips ( = no cue points). to create a new clip collection hit the `+` by the scrollbar. click a clip collection label along the bottom to bring it forward, double click a clip collection label to rename it, middle click (or double-right click) to delete it.
 
