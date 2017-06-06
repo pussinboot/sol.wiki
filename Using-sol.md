@@ -57,6 +57,27 @@ for each clip within the clip collection, mouse over to play through the 5 thumb
 
 ![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/views/clip_org.PNG)
 
+the point of this view is to quickly create clip collections.
+
+when you enter the clip org view, the main window will shrink to just one clip control. 
+
+the clip org window that pops up populates with every clip from your library in a file-hierarchical order, there is a search bar at the top for finding clips by name. double click on a clip to activate it to the 1st layer, or right-click and drag to a clip collection.
+
 ## library organization view
 
 ![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/views/lib_org.PNG)
+
+the point of this view is to quickly organize your clips or add new ones to your library.
+
+the lib org view also will shrink the main window to just one clip control.
+
+the main lib org window displays the same clip file hierarchy as the **browse** clip browser.
+
+the import wizard option lets you import clips by folder and perform the same operations as within the main lib org.
+
+you can use the arrow keys to move around, pressing enter or double-clicking will open a clip in your external video player. multiple selection (with shift or ctrl-clicking) is supported for deletion & tagging. the shortcuts at the bottom of the screen are as follows
+
+- **DEL**ete : the delete key will remove clips from your library or import queue, not actually deleting them from your hard drive
+- **R**ename : opens up a dialog to rename the file
+- **T**ag : opens a dialog that lets you quickly tag clips with any of the tags already in your library or create new ones
+- **M**ove : opens a dialog that lets you move a clip to any other folder where you already have clips or a new one.
