@@ -5,7 +5,10 @@
   - [resolume](https://github.com/pussinboot/sol/wiki/VJ-Software#resolume)
   - [memepv](https://github.com/pussinboot/sol/wiki/VJ-Software#memepv)
   - [isadora](https://github.com/pussinboot/sol/wiki/VJ-Software#isadora)
-- using sol
-  - [main gui overview](https://github.com/pussinboot/sol/wiki/Using-sol)
-  - [configuring midi]
+- [using sol](https://github.com/pussinboot/sol/wiki/Using-sol)
+  - [main gui views](https://github.com/pussinboot/sol/wiki/Using-sol#views)
+    - [full view](https://github.com/pussinboot/sol/wiki/Using-sol#full-view)
+    - [clip org](https://github.com/pussinboot/sol/wiki/Using-sol#clip-organization-view)
+    - [lib org](https://github.com/pussinboot/sol/wiki/Using-sol#library-organization-view)
+  - [configuring midi](https://github.com/pussinboot/sol/wiki/Using-sol#midi)
   - [using sol_mt]
