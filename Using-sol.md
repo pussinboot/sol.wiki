@@ -1,6 +1,6 @@
 # views
 
-this page describes the different views available in the main sol gui
+this section describes the different views available in the main sol gui
 
 ## full view
 
@@ -106,3 +106,4 @@ each line within the outermost `<midi>` tags should look like the following
 
 where `channel, key` come from your midi control, the `osc_msg` is replaced with the desired osc address and message, and `type` is one of the aforementioned midi control types.
 
+# sol_mt
