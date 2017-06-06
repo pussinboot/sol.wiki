@@ -11,4 +11,4 @@
     - [clip org](https://github.com/pussinboot/sol/wiki/Using-sol#clip-organization-view)
     - [lib org](https://github.com/pussinboot/sol/wiki/Using-sol#library-organization-view)
   - [configuring midi](https://github.com/pussinboot/sol/wiki/Using-sol#midi)
-  - [using sol_mt]
+  - [using sol_mt](https://github.com/pussinboot/sol/wiki/Using-sol#sol_mt)
