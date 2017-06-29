@@ -1,4 +1,4 @@
-the setup screen will show the first time you run sol, or any time you select file - edit options after that. do note that changing some settings associated with what player to use or the number of sol parameters will require you to restart sol.
+the setup screen will show the first time you run sol, or any time you select file - edit options after that. do note that changing some settings will require you to restart sol.
 
 ![](https://github.com/pussinboot/sol/raw/master/docs/wiki/screens/setup/1.PNG)
 
