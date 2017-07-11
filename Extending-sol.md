@@ -88,9 +88,15 @@ inputs/outputs that are model specific are specified within the model ie address
 | - | search |
 | /magi/search | perform a search |
 | /magi/search/select/layer{} | select a search result |
-| - | midi |
+| - | midi / associated gui things |
 | /midi | used for midi control |
-
+| /magi/gui/layer{}/qp_lp_toggle | toggle whether pads affect qp or lp |
+| /magi/gui/layer{}/pads_toggle | toggle whether pads activate or delete on press |
+| /magi/gui/layer{}/pad/activate | activate pad |
+| /magi/gui/layer{}/pad/deactivate | deactivate pad |
+| /magi/gui/layer{}/pad_press | press pad (depends on state of pads_toggle) |
+| /magi/gui/layer{}/pad/press_qp | press qp pad |
+| /magi/gui/layer{}/pad/press_lp | press lp pad |
 
 # database
 
@@ -134,6 +140,9 @@ def update_cols(self,what,ij=None):
 
 def update_clip_names(self):
     """ clip names have changed """
+
+def update_gui_directly(self, layer, what, n=-1):
+    """ added for midi control """
 ```
 
 # sol_mt
