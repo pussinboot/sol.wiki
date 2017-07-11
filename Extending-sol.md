@@ -142,7 +142,9 @@ def update_clip_names(self):
     """ clip names have changed """
 
 def update_gui_directly(self, layer, what, n=-1):
-    """ added for midi control """
+    """ added for midi control 
+    what - qp_lp_toggle, pads_toggle, pad_activate, pad_deactivate, pad_press, qp_pad_press, lp_pad_press 
+    n - what index (optional) """
 ```
 
 # sol_mt
