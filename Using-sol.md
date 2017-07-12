@@ -86,9 +86,24 @@ you can use the arrow keys to move around, pressing enter or double-clicking wil
 
 # midi
 
-in order to use a midi controller with sol you need a way to translate midi messages to osc. see [midi2osc.v4p](https://github.com/pussinboot/sol/raw/master/docs/templates/midi2osc.v4p) for an example implementation in vvvv
+select config midi from the menu
 
-sol expects midi messages at osc address `/midi` and for them to be formatted as `[channel, key, n]`
+![](https://github.com/pussinboot/sol/raw/master/docs/wiki/midi_config/overview.PNG)
+attached to the main gui you'll see the config popup, select your midi device or press [f5] to refresh the list, as you hover over interface elements you'll see their associated command name/description. clicking on a block will let you set a midi key to it, which will be highlighted in blue. elements highlighted in green have midi keys set for the currently selected midi input.
+
+activate the midi control you want somehow (press a button, wiggle a slider, etc.) and the keys will populate, check the box next to the key name if this is the control you want to assign. values displays a histogram of the last 5 key values and their counts, use these to determine what type of key to choose
+
+- togl: simple on/off, 127's and 0's only
+- knob: for relative control, more than one of the following: 1, 2, 125, 126 
+- sldr: for absolute control, all values from 0-127
+
+the invert checkbutton lets you invert the effect of a control, ie a sldr type control will map 0-127 to 1-0.
+
+the scale entry is useful for several relative/absolute controls where you want to control the sensitivity of your input
+
+you can also translate midi messages to osc. see [midi2osc.v4p](https://github.com/pussinboot/sol/raw/master/docs/templates/midi2osc.v4p) for an example implementation in vvvv
+
+sol expects midi messages at osc address `/midi` and for them to be formatted as `[channel, key, n]` and then choose osc as your input in the config
 
 ## configuration
 
