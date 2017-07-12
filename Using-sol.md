@@ -88,7 +88,7 @@ you can use the arrow keys to move around, pressing enter or double-clicking wil
 
 select config midi from the menu
 
-![](https://github.com/pussinboot/sol/raw/master/docs/wiki/midi_config/overview.PNG)
+![](https://raw.githubusercontent.com/pussinboot/sol/master/docs/wiki/screens/midi_config/overview.PNG)
 attached to the main gui you'll see the config popup, select your midi device or press [f5] to refresh the list, as you hover over interface elements you'll see their associated command name/description. clicking on a block will let you set a midi key to it, which will be highlighted in blue. elements highlighted in green have midi keys set for the currently selected midi input.
 
 activate the midi control you want somehow (press a button, wiggle a slider, etc.) and the keys will populate, check the box next to the key name if this is the control you want to assign. values displays a histogram of the last 5 key values and their counts, use these to determine what type of key to choose
