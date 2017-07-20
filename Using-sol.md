@@ -105,24 +105,6 @@ you can also translate midi messages to osc. see [midi2osc.v4p](https://github.c
 
 sol expects midi messages at osc address `/midi` and for them to be formatted as `[channel, key, n]` and then choose osc as your input in the config
 
-## configuration
-
-once you have midi input working, hit `file - config midi` to open the midi configuration window.
-
-play the note (whether that means wiggling a knob or hitting a button, etc.) you want to set to a certain action and then click on the action you want to bind it to. right click to clear, middle click to copy the note from the `test input` field. sol will try to identify the type of control itself, the types are as follows:
-
-- `togl` : for piano keys activate on hit down
-- `knob` : for relative controls `+/- n`
-- `sldr` : for absolute controls set to `n/127` (maps to float)
-
-alternatively edit the `midi.xml` file found in your sol savedata folder (you need to run the midi config at least once for it to appear)
-
-each line within the outermost `<midi>` tags should look like the following
-
-`<midi_key key="[channel, key]" osc_msg="/magi/layer0/cue 0" type="togl"/>`
-
-where `channel, key` come from your midi control, the `osc_msg` is replaced with the desired osc address and message, and `type` is one of the aforementioned midi control types.
-
 # sol_mt
 
 `sol_mt` is a secondary gui that can run on the same device as sol or on another device on the same network.
